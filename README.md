@@ -24,6 +24,8 @@ moving the inventory back, so a trade only happens when it still pays after the 
 - Today: rebalancing costs are quoted with the legacy `suggested-fees` endpoint.
 - Next: migrating to the v1 API (`POST /v1/quotes`) for quotes and execution, because the legacy API is
   deprecated. The client is written and waiting for an API key.
+- Execution target: the Across V5 flow, with signed steps executed through the Gateway on Optimism, in
+  place of direct SpokePool deposits. We rebalance after every trade, so the bridge fee is our main cost.
 - Expected routes: WBTC Optimism -> Arbitrum / Ethereum, WETH between L2s, USDC Arbitrum / Ethereum -> Optimism.
 
 ## Status
